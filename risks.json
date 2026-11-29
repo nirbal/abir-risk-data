@@ -9,8 +9,8 @@
     },
     "sources": [
       "BIS Annual Economic Report, June 2026",
-      "Bank of England FPC Record, September 2026",
       "Bank of England Financial Stability Report, July 2026",
+      "Bank of England Financial Stability Report, November 2026",
       "ECB Financial Stability Review, November 2026",
       "FSB 2025 Annual Report",
       "FSB Chair's letter to the G20 and stablecoin note, October 2026",
@@ -42,8 +42,8 @@
         {
           "id": "r01",
           "title": "זינוק בתשואות אג\"ח ממשלתיות וחוב ציבורי",
-          "severity": 9.8,
-          "likelihood": 9.8,
+          "severity": 9.5,
+          "likelihood": 9.6,
           "source": "IMF GFSR אוקטובר 2026",
           "bodies": [
             "IMF·10/26",
@@ -51,17 +51,17 @@
             "WEF·01/26",
             "WorldBank·06/26",
             "BIS·06/26",
-            "BoE·09/26",
             "Fed·11/26",
             "Fed-סקר·11/26",
-            "ECB·11/26"
+            "ECB·11/26",
+            "BoE·11/26"
           ],
-          "detail": "ה-IMF מגדיר עלייה חדה בתשואות אג\"ח ממשלתיות כתרחיש השלילי המרכזי. התשואות עלו מאז פברואר 2026 בגלל מחירי אנרגיה ופרמיות סיכון. החוב הציבורי העולמי קרוב ל-100% תוצר, הרמה הגבוהה מאז מלחמת העולם השנייה, וסיכוני המחזור לא נפתרו. BIS (יוני) צופה ירידות תכופות וחדות יותר בערך אג\"ח ממשלתיות. יו\"ר ה-FSB (אוקטובר) הצביע על תנודתיות מוגברת בשוקי אג\"ח ממשלתיות. ה-FPC של BoE (ספטמבר) ציין שתשואות הגילט והאוצר האמריקאי הגיעו לרמות שלא נראו מאז 2008, ושהסבירות שפגיעויות החוב הריבוני, הערכות השווי והאשראי המסוכן יתממשו יחד עלתה. מליאת ה-FSB (נובמבר) קבעה שתשואות האג\"ח הממשלתיות הגיעו לשיא של עשורים ושעלויות שירות החוב עולות, וה-ECB (נובמבר) מונה את חוסר האיזון הפיסקלי בין שלושת הסיכונים המרכזיים.",
+          "detail": "ה-IMF מגדיר עלייה חדה בתשואות אג\"ח ממשלתיות כתרחיש השלילי המרכזי. התשואות עלו מאז פברואר 2026 בגלל מחירי אנרגיה ופרמיות סיכון. החוב הציבורי העולמי קרוב ל-100% תוצר, הרמה הגבוהה מאז מלחמת העולם השנייה, וסיכוני המחזור לא נפתרו. BIS (יוני) צופה ירידות תכופות וחדות יותר בערך אג\"ח ממשלתיות. יו\"ר ה-FSB (אוקטובר) הצביע על תנודתיות מוגברת בשוקי אג\"ח ממשלתיות. ה-FSR של BoE (נובמבר) מציין שהחשש לגבי קיימות החוב הריבוני התעצם ושיחסי החוב לתוצר ממשיכים לעלות, אך שוק הגילט נותר מסודר; מוקד הלחץ הוא צרפת. מליאת ה-FSB (נובמבר) קבעה שתשואות האג\"ח הממשלתיות הגיעו לשיא של עשורים ושעלויות שירות החוב עולות, וה-ECB (נובמבר) מונה את חוסר האיזון הפיסקלי בין שלושת הסיכונים המרכזיים.",
           "trend": "↑↑",
           "badge": "קריטי ביותר",
           "links": [
             "https://openknowledge.worldbank.org/entities/publication/e96798d7-a81d-44ea-8287-1b4d6ea83f75",
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
@@ -73,8 +73,8 @@
         {
           "id": "r02",
           "title": "תיקון שוק הקשור ל-AI",
-          "severity": 9.5,
-          "likelihood": 9.6,
+          "severity": 9.2,
+          "likelihood": 9.4,
           "source": "IMF GFSR אוקטובר 2026",
           "bodies": [
             "IMF·10/26",
@@ -82,16 +82,16 @@
             "FSB·10/26",
             "WorldBank·06/26",
             "ECB·11/26",
-            "BoE·09/26",
             "Fed·11/26",
-            "Fed-סקר·11/26"
+            "Fed-סקר·11/26",
+            "BoE·11/26"
           ],
-          "detail": "אחד משלושת הסיכונים המרכזיים ב-GFSR. ה-IMF מציין שמכפילי הרווח ירדו כי הרווחים עוקפים תחזיות, ולכן ההערכות פחות מנופחות מבועת הדוט-קום. הסיכון הוא תיקון חד אם ציפיות הפריון מ-AI יוערכו מחדש. כאן יש מחלוקת: BoE (יולי) מעריך שההערכות מתוחות יותר, וה-ECB (נובמבר) מונה את הערכות השווי של AI בין שלושת הסיכונים המרכזיים ומציין שהן נשענות על ציפיות רווח שאפתניות מאוד. יו\"ר ה-FSB (אוקטובר) הזהיר שהשווקים נותרו חשופים לתיקון לא מסודר.",
+          "detail": "אחד משלושת הסיכונים המרכזיים ב-GFSR. ה-IMF מציין שמכפילי הרווח ירדו כי הרווחים עוקפים תחזיות, ולכן ההערכות פחות מנופחות מבועת הדוט-קום. הסיכון הוא תיקון חד אם ציפיות הפריון מ-AI יוערכו מחדש. כאן יש מחלוקת: BoE (נובמבר) מעריך שההערכות עדיין מתוחות ושמחירי המניות רגישים מאוד לשינוי ציפיות, וה-ECB (נובמבר) מונה את הערכות השווי של AI בין שלושת הסיכונים המרכזיים ומציין שהן נשענות על ציפיות רווח שאפתניות מאוד. יו\"ר ה-FSB (אוקטובר) הזהיר שהשווקים נותרו חשופים לתיקון לא מסודר.",
           "trend": "↑",
           "badge": "קריטי",
           "links": [
             "https://openknowledge.worldbank.org/entities/publication/e96798d7-a81d-44ea-8287-1b4d6ea83f75",
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.fsb.org/2026/10/fsb-chairs-letter-to-g20-finance-ministers-and-central-bank-governors-october-2026/",
@@ -102,22 +102,22 @@
         {
           "id": "r03",
           "title": "מימון AI בחוב — תחרות על אשראי",
-          "severity": 8.7,
-          "likelihood": 8.8,
+          "severity": 8.4,
+          "likelihood": 8.6,
           "source": "IMF GFSR אוקטובר 2026",
           "bodies": [
             "IMF·10/26",
             "WEF·01/26",
             "FSB·11/26",
-            "BoE·09/26",
             "Fed·11/26",
-            "ECB·11/26"
+            "ECB·11/26",
+            "BoE·11/26"
           ],
-          "detail": "חלקן של ענקיות הענן בהנפקות אג\"ח בדירוג השקעה עלה ל-10%, לעומת פחות מ-1% מאז 2024. ההנפקות מתחרות על הון עם אג\"ח ממשלתיות ומגבירות את החשיפה של שוק האשראי לסקטור אחד. לפי ה-FSR של ה-Fed (נובמבר), הנפקות החוב הקשורות למחשוב מתקדם עברו 680 מיליארד דולר עד אוקטובר 2026, לעומת 130 מיליארד ב-2023, ולבנקים האמריקאיים הגדולים חשיפה של קרוב לטריליון דולר לחברות בתחום. ה-Fed מציין גם דינמיקה של מימון מעגלי. ה-ECB (נובמבר) מקדיש תיבה למימון AI בחוב ומציין הנפקות בהיקף גדול מאוד למרות עליית התשואות הארוכות. מליאת ה-FSB (נובמבר) הזהירה שגל החוב עלול ליצור לחצי שירות חוב וסיכוני כשל משמעותיים אם הערכות השווי או ההכנסות מ-AI יאכזבו.",
+          "detail": "חלקן של ענקיות הענן בהנפקות אג\"ח בדירוג השקעה עלה ל-10%, לעומת פחות מ-1% מאז 2024. ההנפקות מתחרות על הון עם אג\"ח ממשלתיות ומגבירות את החשיפה של שוק האשראי לסקטור אחד. לפי ה-FSR של ה-Fed (נובמבר), הנפקות החוב הקשורות למחשוב מתקדם עברו 680 מיליארד דולר עד אוקטובר 2026, לעומת 130 מיליארד ב-2023, ולבנקים האמריקאיים הגדולים חשיפה של קרוב לטריליון דולר לחברות בתחום. ה-Fed מציין גם דינמיקה של מימון מעגלי. ה-ECB (נובמבר) מקדיש תיבה למימון AI בחוב ומציין הנפקות בהיקף גדול מאוד למרות עליית התשואות הארוכות. BoE (נובמבר) צופה הנפקות אג\"ח של ענקיות הענן מעל 305 מיליארד דולר ב-2026 ומזהיר שעלייה בחשיפות האשראי ל-AI עלולה לחזק פגיעויות קיימות. מליאת ה-FSB (נובמבר) הזהירה שגל החוב עלול ליצור לחצי שירות חוב וסיכוני כשל משמעותיים אם הערכות השווי או ההכנסות מ-AI יאכזבו.",
           "trend": "↑",
           "badge": "גבוה מאוד",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
@@ -128,20 +128,22 @@
         {
           "id": "r04",
           "title": "מינוף בשווקים חוץ-בנקאיים (NBFI)",
-          "severity": 9.3,
-          "likelihood": 8.5,
+          "severity": 9.0,
+          "likelihood": 8.8,
           "source": "FSB NBFI Monitoring Report דצמבר 2025",
           "bodies": [
             "FSB·12/25",
             "IMF·10/26",
             "WEF·01/26",
             "BIS·06/26",
-            "Fed·11/26"
+            "Fed·11/26",
+            "BoE·11/26"
           ],
           "detail": "מגזר ה-NBFI צמח ב-2024 בקצב כפול מהבנקאות. קשרי גומלין הדוקים עם הבנקים דרך פיקדונות, ריפו ואשראי. ה-FSB ממשיך לעבוד על פערי נתונים בתחום (מליאת יוני 2026).",
           "trend": "↑",
           "badge": "קריטי",
           "links": [
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.fsb.org/",
@@ -159,14 +161,14 @@
             "IMF·10/26",
             "FSB·11/26",
             "BIS·06/26",
-            "BoE·09/26",
-            "Fed·11/26"
+            "Fed·11/26",
+            "BoE·11/26"
           ],
-          "detail": "סיכון חדש. הפוזיציות המנייתיות של קרנות גידור יחד עם הלוואות מרג'ין עלו מ-10% לכ-15% מתוצר המדינות המפותחות. מינוף גובר וחפיפה בתיקים עלולים להגביר יציאות בזמן לחץ, כולל בשוק האג\"ח הממשלתי. BIS מצטרף לאזהרה. ה-FPC של BoE (ספטמבר) מעריך שמינוף קרנות הגידור בשוק הגילט יציב אך גבוה, ושהלוואות הריפו נטו שלהן גבוהות במונחים היסטוריים. ה-Fed (נובמבר) מדווח שהמינוף הנומינלי הגולמי של קרנות הגידור הגיע לרמה הגבוהה ביותר מאז תחילת המדידה ב-2013.",
+          "detail": "סיכון חדש. הפוזיציות המנייתיות של קרנות גידור יחד עם הלוואות מרג'ין עלו מ-10% לכ-15% מתוצר המדינות המפותחות. מינוף גובר וחפיפה בתיקים עלולים להגביר יציאות בזמן לחץ, כולל בשוק האג\"ח הממשלתי. BIS מצטרף לאזהרה. BoE (נובמבר) מעריך שמינוף קרנות הגידור נותר גבוה במונחים היסטוריים, ושהלוואות הריפו נטו בגילט ירדו מעט מאז יולי אך נותרו גבוהות. ה-Fed (נובמבר) מדווח שהמינוף הנומינלי הגולמי של קרנות הגידור הגיע לרמה הגבוהה ביותר מאז תחילת המדידה ב-2013.",
           "trend": "↑",
           "badge": "גבוה מאוד",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
@@ -185,8 +187,8 @@
         {
           "id": "r06",
           "title": "הלם אנרגיה — מלחמה במזרח התיכון",
-          "severity": 8.7,
-          "likelihood": 9.1,
+          "severity": 8.5,
+          "likelihood": 8.9,
           "source": "World Bank GEP יוני 2026, IMF WEO אוקטובר 2026",
           "bodies": [
             "IMF·10/26",
@@ -194,16 +196,16 @@
             "FSB·06/26",
             "BIS·06/26",
             "OECD·09/26",
-            "BoE·09/26",
             "WorldBank·10/26",
             "Fed-סקר·11/26",
-            "ECB·11/26"
+            "ECB·11/26",
+            "BoE·11/26"
           ],
-          "detail": "הבנק העולמי (אוקטובר) צופה עלייה של 32% במחירי האנרגיה ב-2026 וברנט ממוצע של 91 דולר, וירידה של 5.2% בהיצע הנפט, החדה ביותר מזה ארבעה עשורים מחוץ למיתון 2020. המלאים התדלדלו, ולכן העולם חשוף יותר לזעזועי היצע נוספים; בתרחיש השלילי ברנט ממוצע של 105 דולר ב-2027. ה-FPC של BoE (ספטמבר) מציין שהסלמה מחודשת במזרח התיכון וברנט מעל 100 דולר מגבירים את הסיכון שפגיעויות יתממשו יחד. תרחישי ה-IMF: 3.1% צמיחה עם נפט ב-82 דולר, 2.5% עם 100 דולר, ו-2.0% עם 110 דולר. מנגד, OECD (ספטמבר) מעריך שהכלכלה העולמית ספגה את ההלם טוב מהצפוי. בסקר ה-Fed מאביב זה היה הסיכון השני בחשיבותו; בסקר הסתיו מחירי האנרגיה ירדו למקום השישי. ה-ECB (נובמבר) בוחן בתיבה ייעודית את השפעת זעזועי היצע הנפט על חוסן החברות ואיכות נכסי הבנקים.",
+          "detail": "הבנק העולמי (אוקטובר) צופה עלייה של 32% במחירי האנרגיה ב-2026 וברנט ממוצע של 91 דולר, וירידה של 5.2% בהיצע הנפט, החדה ביותר מזה ארבעה עשורים מחוץ למיתון 2020. המלאים התדלדלו, ולכן העולם חשוף יותר לזעזועי היצע נוספים; בתרחיש השלילי ברנט ממוצע של 105 דולר ב-2027. BoE (נובמבר) מתאר את המלחמה במזרח התיכון כזעזוע היצע שלילי וממושך לכלכלה העולמית, עם ברנט סביב 92 דולר. תרחישי ה-IMF: 3.1% צמיחה עם נפט ב-82 דולר, 2.5% עם 100 דולר, ו-2.0% עם 110 דולר. מנגד, OECD (ספטמבר) מעריך שהכלכלה העולמית ספגה את ההלם טוב מהצפוי. בסקר ה-Fed מאביב זה היה הסיכון השני בחשיבותו; בסקר הסתיו מחירי האנרגיה ירדו למקום השישי. ה-ECB (נובמבר) בוחן בתיבה ייעודית את השפעת זעזועי היצע הנפט על חוסן החברות ואיכות נכסי הבנקים.",
           "trend": "↑",
           "badge": "גבוה מאוד",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
@@ -247,8 +249,8 @@
         {
           "id": "r08",
           "title": "אינפלציה חוזרת והידוק מוניטרי",
-          "severity": 8.9,
-          "likelihood": 9.2,
+          "severity": 8.8,
+          "likelihood": 9.1,
           "source": "IMF WEO אוקטובר 2026",
           "bodies": [
             "IMF·10/26",
@@ -257,13 +259,15 @@
             "BIS·06/26",
             "Fed·05/26",
             "OECD·09/26",
-            "Fed-סקר·11/26"
+            "Fed-סקר·11/26",
+            "BoE·11/26"
           ],
           "detail": "ה-IMF העלה את תחזית האינפלציה העולמית ל-2026 ל-4.7%, בעיקר בגלל אנרגיה ומזון. לפי הבנק העולמי, בנקים מרכזיים שומרים על מדיניות הדוקה יותר. ריבית גבוהה לאורך זמן מייקרת מימון בכל העולם. BIS (יוני) מזהיר שהאינפלציה עלולה להתקבע.",
           "trend": "↑↑",
-          "badge": "קריטי",
+          "badge": "גבוה מאוד",
           "links": [
             "https://openknowledge.worldbank.org/entities/publication/e96798d7-a81d-44ea-8287-1b4d6ea83f75",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.federalreserve.gov/publications/financial-stability-report.htm",
@@ -275,19 +279,21 @@
         {
           "id": "r09",
           "title": "שיבושי שרשרת אספקה גלובלית",
-          "severity": 8.0,
-          "likelihood": 7.2,
+          "severity": 7.6,
+          "likelihood": 7.4,
           "source": "World Bank GEP יוני 2026",
           "bodies": [
             "IMF·10/26",
             "WEF·01/26",
             "BIS·06/26",
-            "WorldBank·10/26"
+            "WorldBank·10/26",
+            "BoE·11/26"
           ],
           "detail": "שיבושי אספקת אנרגיה נוספו להגבלות על חומרי גלם קריטיים ומוליכים למחצה. הבנק העולמי הוריד תחזיות לכשני שלישים מהכלכלות, בין השאר בגלל המחירים הגבוהים ואי-הוודאות. הבנק העולמי (אוקטובר) מצביע על שיבוש משלוחי תבואה, עלייה של 10% במחירי המזון ומחירי שיא למתכות תעשייתיות.",
           "trend": "↑",
-          "badge": "גבוה מאוד",
+          "badge": "גבוה",
           "links": [
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.imf.org/en/publications/gfsr/issues/2026/10/13/global-financial-stability-report-october-2026",
             "https://www.weforum.org/publications/global-risks-report-2026/",
@@ -335,15 +341,15 @@
             "BIS·06/26",
             "WEF·01/26",
             "ECB·11/26",
-            "BoE·09/26",
             "Fed·11/26",
-            "Fed-סקר·11/26"
+            "Fed-סקר·11/26",
+            "BoE·11/26"
           ],
-          "detail": "ה-FSB פרסם דוח ייעודי: שוק של 1.5 עד 2.0 טריליון דולר, מרוכז בכמה מדינות. סימני הרעה: שימוש גובר בהלוואות PIK, אטימות בהערכות שווי, קשרים עמוקים עם בנקים, מבטחים ופרייבט אקוויטי, וקרנות עם אפשרויות פדיון. השוק לא נבחן במיתון ממושך. ה-Fed (נובמבר) מחמיר את הערכתו: שיעור הכשלים בהלוואות עלה לקצה העליון של ההיסטוריה הקצרה של השוק, השימוש ב-PIK גבוה ובקשות הפדיון עדיין גבוהות. מנגד, בסקר ה-Fed פחות משיבים ציינו את הנושא, והוא ירד ממקום 4 למקום 9. ה-ECB (מאי) רואה חשיפה ישירה מוגבלת. יו\"ר ה-FSB חזר על האזהרה במכתב ל-G20 באוקטובר.",
+          "detail": "ה-FSB פרסם דוח ייעודי: שוק של 1.5 עד 2.0 טריליון דולר, מרוכז בכמה מדינות. סימני הרעה: שימוש גובר בהלוואות PIK, אטימות בהערכות שווי, קשרים עמוקים עם בנקים, מבטחים ופרייבט אקוויטי, וקרנות עם אפשרויות פדיון. השוק לא נבחן במיתון ממושך. ה-Fed (נובמבר) מחמיר את הערכתו: שיעור הכשלים בהלוואות עלה לקצה העליון של ההיסטוריה הקצרה של השוק, השימוש ב-PIK גבוה ובקשות הפדיון עדיין גבוהות. מנגד, בסקר ה-Fed פחות משיבים ציינו את הנושא, והוא ירד ממקום 4 למקום 9. BoE (נובמבר) מדווח שלחץ האשראי בחלקים של השוק גבר ושהשווקים הפרטיים לא נבחנו בהיקפם הנוכחי. ה-ECB (מאי) רואה חשיפה ישירה מוגבלת. יו\"ר ה-FSB חזר על האזהרה במכתב ל-G20 באוקטובר.",
           "trend": "↑↑",
           "badge": "גבוה",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
@@ -362,14 +368,14 @@
             "FSB·02/26",
             "BIS·06/26",
             "IMF·10/26",
-            "BoE·09/26",
-            "Fed·11/26"
+            "Fed·11/26",
+            "BoE·11/26"
           ],
-          "detail": "ה-FSB הזהיר בפברואר ממינוף וריכוזיות בשווקי ריפו מגובי אג\"ח ממשלתיות. ה-IMF באוקטובר מצא שהלוואות הריפו של קרנות גידור באירופה ובארה\"ב התפרקו חלקית ללא לחץ בולט, ולכן הסיכון ירד מעט. ה-FPC של BoE (ספטמבר) מגדיר את חוסן שוק הריפו של הגילט כעדיפות, ומקדם רפורמה ביחס המינוף.",
+          "detail": "ה-FSB הזהיר בפברואר ממינוף וריכוזיות בשווקי ריפו מגובי אג\"ח ממשלתיות. ה-IMF באוקטובר מצא שהלוואות הריפו של קרנות גידור באירופה ובארה\"ב התפרקו חלקית ללא לחץ בולט, ולכן הסיכון ירד מעט. BoE (נובמבר) מגדיר את חוסן שוק הריפו של הגילט כעדיפות מרכזית ויפרסם מפת דרכים במחצית הראשונה של 2027.",
           "trend": "↓",
           "badge": "גבוה",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.fsb.org/uploads/P030226.pdf",
@@ -379,20 +385,22 @@
         {
           "id": "r13",
           "title": "נדל\"ן מסחרי — ירידת שווי נמשכת",
-          "severity": 7.0,
-          "likelihood": 6.5,
+          "severity": 6.8,
+          "likelihood": 6.8,
           "source": "FSB 2025 Annual Report",
           "bodies": [
             "FSB·03/26",
             "IMF·10/26",
             "WorldBank·06/26",
-            "Fed·11/26"
+            "Fed·11/26",
+            "BoE·11/26"
           ],
-          "detail": "מחירי נדל\"ן מסחרי ירדו בחדות ב-2022 עד 2024, בעיקר משרדים. ה-FSB (הדוח השנתי, מרץ 2026) מציין שהמחירים היו יציבים יותר ב-2025 ושהמערכת עמדה עד כה בלחץ, אך הפגיעויות נמשכות: פער נזילות בקרנות נדל\"ן פתוחות, מינוף גבוה בחלק מקרנות הנדל\"ן וה-REITs, אטימות בהערכות השווי וקשרים מורכבים בין בנקים לגופים חוץ-בנקאיים. מנגד, ה-Fed (נובמבר) מעריך שמחירי הנדל\"ן המסחרי בארה\"ב יציבים ושהארכות של מלווים מיתנו עד כה את גל הפירעונות.",
+          "detail": "מחירי נדל\"ן מסחרי ירדו בחדות ב-2022 עד 2024, בעיקר משרדים. ה-FSB (הדוח השנתי, מרץ 2026) מציין שהמחירים היו יציבים יותר ב-2025 ושהמערכת עמדה עד כה בלחץ, אך הפגיעויות נמשכות: פער נזילות בקרנות נדל\"ן פתוחות, מינוף גבוה בחלק מקרנות הנדל\"ן וה-REITs, אטימות בהערכות השווי וקשרים מורכבים בין בנקים לגופים חוץ-בנקאיים. BoE (נובמבר) מתאר תנאי מימון עמידים יחסית, אך מציין שהארכות הלוואות עלולות לדחות את גילוי המחירים וההפסדים. מנגד, ה-Fed (נובמבר) מעריך שמחירי הנדל\"ן המסחרי בארה\"ב יציבים ושהארכות של מלווים מיתנו עד כה את גל הפירעונות.",
           "trend": "→",
           "badge": "מרומז",
           "links": [
             "https://openknowledge.worldbank.org/entities/publication/e96798d7-a81d-44ea-8287-1b4d6ea83f75",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.fsb.org/2026/03/promoting-global-financial-stability-2025-fsb-annual-report/",
             "https://www.imf.org/en/publications/gfsr/issues/2026/10/13/global-financial-stability-report-october-2026"
@@ -407,15 +415,15 @@
           "bodies": [
             "IMF·10/26",
             "FSB·11/26",
-            "BoE·09/26",
             "Fed·11/26",
-            "ECB·11/26"
+            "ECB·11/26",
+            "BoE·11/26"
           ],
           "detail": "כותרת פרק 1 ב-GFSR מסכמת את המצב: מתחת לעמידות מסתתרים סיכונים עולים ופגיעויות שלא נפתרו. במליאת יוני ה-FSB הזהיר שצירוף של זעזועים עלול להפעיל כמה פגיעויות בבת אחת. ה-ECB (נובמבר) מדווח שמרווחי האג\"ח הקונצרניות בגוש האירו התרחבו לאחרונה ובוחן את התפרקות דחיסת המרווחים. מליאת ה-FSB (נובמבר) חזרה על החשש שזעזוע גדול יפעיל כמה פגיעויות בבת אחת.",
           "trend": "→",
           "badge": "גבוה מאוד",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
             "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
@@ -434,24 +442,24 @@
         {
           "id": "r15",
           "title": "מתקפות סייבר וכשל תשתית IT פיננסית",
-          "severity": 9.1,
-          "likelihood": 9.3,
+          "severity": 8.8,
+          "likelihood": 9.1,
           "source": "IMF GFSR אוקטובר 2026, FSB Chair letter אוגוסט 2026",
           "bodies": [
             "IMF·10/26",
             "FSB·08/26",
             "BIS·06/26",
             "WEF·01/26",
-            "BoE·09/26",
             "Fed·11/26",
             "Fed-סקר·11/26",
-            "ECB·11/26"
+            "ECB·11/26",
+            "BoE·11/26"
           ],
-          "detail": "סייבר הוא אחד משלושת הסיכונים המרכזיים ב-GFSR אוקטובר 2026. אירוע CrowdStrike 2024 חשף את התלות של בנקים, ברוקרים ופינטק בספקים משותפים. מתקפה ממוקדת עלולה לגרום לנזק מערכתי. BoE: מודלי AI מתקדמים הופכים מתקפות לתחכומיות ורחבות יותר. יו\"ר ה-FSB (אוגוסט) הגדיר את השפעת AI מתקדם על סיכוני הסייבר כ\"חשש המיידי ביותר\" של המערכת הפיננסית. ה-Fed (נובמבר) מדווח על עלייה בתדירות אירועי סייבר שמעורבות בהם מערכות AI סוכניות, ובסקר ה-Fed מתקפות סייבר עלו למקום הרביעי. ה-ECB (נובמבר) מקדיש מאמר לקשר בין AI לסייבר ומעריך שיכולות המודלים הגבירו את סיכוני הסייבר והתפעול.",
+          "detail": "סייבר הוא אחד משלושת הסיכונים המרכזיים ב-GFSR אוקטובר 2026. אירוע CrowdStrike 2024 חשף את התלות של בנקים, ברוקרים ופינטק בספקים משותפים. מתקפה ממוקדת עלולה לגרום לנזק מערכתי. BoE (נובמבר) קובע שסיכוני הסייבר והתפעול הופכים לאיום בולט יותר על היציבות הפיננסית. יו\"ר ה-FSB (אוגוסט) הגדיר את השפעת AI מתקדם על סיכוני הסייבר כ\"חשש המיידי ביותר\" של המערכת הפיננסית. ה-Fed (נובמבר) מדווח על עלייה בתדירות אירועי סייבר שמעורבות בהם מערכות AI סוכניות, ובסקר ה-Fed מתקפות סייבר עלו למקום הרביעי. ה-ECB (נובמבר) מקדיש מאמר לקשר בין AI לסייבר ומעריך שיכולות המודלים הגבירו את סיכוני הסייבר והתפעול.",
           "trend": "↑↑",
-          "badge": "קריטי",
+          "badge": "גבוה מאוד",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
@@ -485,21 +493,21 @@
         {
           "id": "r17",
           "title": "סיכוני אימוץ AI במוסדות פיננסיים",
-          "severity": 8.4,
-          "likelihood": 8.2,
+          "severity": 8.0,
+          "likelihood": 7.9,
           "source": "FSB Chair letter (אוגוסט 2026), FSB AI Sound Practices (אוקטובר 2026)",
           "bodies": [
             "FSB·08/26",
             "BIS·06/26",
             "IMF·10/26",
-            "BoE·09/26",
-            "ECB·11/26"
+            "ECB·11/26",
+            "BoE·11/26"
           ],
           "detail": "סיכון חדש. ה-FSB פרסם להערות דוח על נוהלי אימוץ אחראי של AI במוסדות פיננסיים, לבקשת נשיאות ה-G20. הדאגות: תלות בספקי מודלים מעטים, החלטות אוטומטיות מתואמות ופערי ממשל. BoE (יולי) קובע ש-AI מתקדם הגדיל משמעותית את הסיכונים התפעוליים. יו\"ר ה-FSB (אוגוסט) הזהיר שתלות מרוכזת בספקי טכנולוגיה מעטים עלולה לערער את אמון השוק, וה-FSB פרסם באוקטובר את הנוהלים הסופיים לאימוץ AI. ה-ECB (נובמבר) מקדיש מאמר מיוחד להשלכות אימוץ AI בתעשייה הפיננסית על היציבות.",
           "trend": "↑↑",
           "badge": "גבוה מאוד",
           "links": [
-            "https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-september-2026",
+            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "https://www.bis.org/press/p260628.htm",
             "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
             "https://www.fsb.org/2026/08/fsb-chairs-letter-to-g20-finance-ministers-and-central-bank-governors-august-2026/",
