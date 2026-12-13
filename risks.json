@@ -205,7 +205,7 @@
           "title": "הלם אנרגיה — מלחמה במזרח התיכון",
           "severity": 8.7,
           "likelihood": 9.0,
-          "source": "World Bank GEP יוני 2026, IMF WEO אוקטובר 2026",
+          "source": "World Bank CMO אוקטובר 2026, IMF WEO אוקטובר 2026",
           "bodies": [
             "IMF·10/26",
             "WEF·01/26",
@@ -299,7 +299,7 @@
           "title": "שיבושי שרשרת אספקה גלובלית",
           "severity": 7.7,
           "likelihood": 8.0,
-          "source": "World Bank GEP יוני 2026",
+          "source": "World Bank CMO אוקטובר 2026",
           "bodies": [
             "IMF·10/26",
             "WEF·01/26",
@@ -354,7 +354,7 @@
           "title": "אשראי פרטי (Private Credit) — שוק לא נבחן",
           "severity": 7.7,
           "likelihood": 8.2,
-          "source": "FSB Report on Vulnerabilities in Private Credit, מאי 2026",
+          "source": "FSB, מכתב היו״ר ל-G20 אוקטובר 2026",
           "bodies": [
             "FSB·10/26",
             "IMF·10/26",
@@ -525,7 +525,7 @@
           "title": "סיכוני אימוץ AI במוסדות פיננסיים",
           "severity": 7.9,
           "likelihood": 8.3,
-          "source": "FSB Chair letter (אוגוסט 2026), FSB AI Sound Practices (אוקטובר 2026)",
+          "source": "FSB Chair letter (אוגוסט 2026)",
           "bodies": [
             "FSB·08/26",
             "BIS·06/26",
@@ -584,7 +584,7 @@
           "title": "חוב ריבוני בשווקים מתפתחים",
           "severity": 8.2,
           "likelihood": 7.9,
-          "source": "World Bank GEP יוני 2026",
+          "source": "World Bank International Debt Report נובמבר 2026",
           "bodies": [
             "WorldBank·11/26",
             "IMF·10/26",
